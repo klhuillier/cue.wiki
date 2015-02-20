@@ -37,9 +37,11 @@ The done method will always wrap the rejection reason in a RejectedException.
 
 A simple example in code:
 
-`Promise<Cart> promise = asyncGetUser(userId)`
-`.then(user -> { appCtrl.setUser(user); return getCart(user); })`
-`.then(cart -> { appCtrl.setCart(cart); })`
-`.fail(ex -> logError(ex))`
-`.always(() -> closeResources())`
-`.done();`
+```
+Promise<Cart> promise = asyncGetUser(userId)
+.then(user -> { appCtrl.setUser(user); return getCart(user); })
+.then(cart -> { appCtrl.setCart(cart); })
+.fail(ex -> logError(ex))
+.always(() -> closeResources())
+.done();
+```
