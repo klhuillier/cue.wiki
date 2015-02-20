@@ -1,4 +1,4 @@
-Welcome to the cue wiki!
+``Welcome to the cue wiki!
 
 As those familiar with the JavaScript library [q](https://github.com/kriskowal/q) may quickly notice, this project was inspired by the q API. It operates a bit differently due to differences in the languages.
 
@@ -37,11 +37,9 @@ The done method will always wrap the rejection reason in a RejectedException.
 
 A simple example in code:
 
-`
-    Promise<Cart> promise = asyncGetUser(userId)
-    .then(user -> { appCtrl.setUser(user); return getCart(user); })
-    .then(cart -> { appCtrl.setCart(cart); })
-    .fail(ex -> logError(ex))
-    .always(() -> closeResources())
-    .done();
-`
+`Promise<Cart> promise = asyncGetUser(userId)`
+`.then(user -> { appCtrl.setUser(user); return getCart(user); })`
+`.then(cart -> { appCtrl.setCart(cart); })`
+`.fail(ex -> logError(ex))`
+`.always(() -> closeResources())`
+`.done();`
